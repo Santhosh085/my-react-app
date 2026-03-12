@@ -1,0 +1,39 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial;
+  background: #f0f0f0;
+  margin: 0;        /* ← இது முக்கியம் */
+  padding: 0;
+}
+
+nav {
+  background: #333;
+  padding: 15px 30px;
+  display: flex;
+  gap: 20px;
+  position: fixed;  /* ← top-ல fix பண்ணும் */
+  top: 0;           /* ← மேலே வரும் */
+  width: 100%;      /* ← full width */
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+nav a:hover {
+  color: #4CAF50;
+}
+
+h1 {
+  text-align: center;
+  margin-top: 100px;
+  color: #333;
+  font-size: 40px;
+}
